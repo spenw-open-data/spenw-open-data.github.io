@@ -823,22 +823,15 @@
 
 			if(typeof this.events.initMap==="function") this.events.initMap.call(this);
 			else{
-				// Create a map label pane so labels can sit above polygons
-				this.map.createPane('labels');
-				this.map.getPane('labels').style.zIndex = 650;
-				this.map.getPane('labels').style.pointerEvents = 'none';
-
-				L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}.png', {
-					attribution: '',
-					pane: 'labels'
-				}).addTo(this.map);
-
-				// CartoDB map
-				L.tileLayer('https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_nolabels/{z}/{x}/{y}.png', {
-					attribution: 'Tiles: &copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="http://cartodb.com/attributions">CartoDB</a>',
-					subdomains: 'abcd',
-					maxZoom: 19
-				}).addTo(this.map);
+				// OpenStreetMap standard basemap
+				L.tileLayer(
+					'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+					{
+						maxZoom: 19,
+						attribution:
+							'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+					}
+				).addTo(this.map);
 			}
 
 			info = L.control({'position':'topright'});
