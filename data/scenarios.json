@@ -257,8 +257,10 @@
 				"primary":{"file":"scenarios/ACCELERATED_DECARBONISATION/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"A description goes here"
+		"description":"<ul><li>Fastest route to decarbonisation.</li><li>Electrification across all sectors.</li><li>High growth in EVs, heat pumps and renewables.</li></ul>"
 	},
+
+	
 	"Best view":{
 		"color":"#00245d",
 		"css":"best-view",
@@ -517,9 +519,10 @@
 				"primary":{"file":"scenarios/BEST_VIEW/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"A description goes here",
+		"description":"<ul><li>Most likely outlook to 2030.</li><li>Electrification drives decarbonisation.</li><li>Conservative demand growth assumptions.</li></ul>",
 		"negativecolor":"#d7191c"
 	},
+	
 	"Counterfactual":{
 		"color":"#3a3735",
 		"css":"counterfactual",
@@ -778,7 +781,7 @@
 				"primary":{"file":"scenarios/COUNTERFACTUAL/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"<ul><li>Does not meet net zero by 2050</li><li>Slowest decarbonisation effort</li><li>Heavy reliance on gas across all sectors</li></ul>",
+		"description":"<ul><li>Does not meet net zero targets</li><li>Slowest EV and heat pump uptake.</li><li>Continued high reliance on gas across all sectors</li></ul>",
 		"negativecolor":"#d7191c"
 	},
 	"Electric Engagement":{
@@ -1039,7 +1042,7 @@
 				"primary":{"file":"scenarios/ELECTRIC_ENGAGEMENT/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"<ul><li>Net zero compliant to 2050 target</li><li>Electricity is the main energy source for heating</li></ul>",
+		"description":"<ul><li>Net Zero driven by electrification.</li><li>High EV and heat pump uptake.</li><li>Strong consumer participation.</li></ul>",
 		"negativecolor":"#5e3c99"
 	},
 	"Holistic Transition":{
@@ -1300,7 +1303,7 @@
 				"primary":{"file":"scenarios/HOLISTIC_TRANSITION/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"<ul><li>Net zero compliant to 2050 target</li><li>Heating primarily through electricity</li><li>Hydrogen used around industrial clusters</li><li>Smart homes and electric vehicles provide grid flexibility</li></ul>",
+		"description":"<ul><li>Achieves Net Zero through electrification.</li><li>Hydrogen supports industrial clusters.</li><li>Highest adoption of heat pumps and consumer engagement.</li></ul>",
 		"negativecolor":"#d01c8b"
 	},
 	"Hydrogen Evolution":{
@@ -1561,7 +1564,7 @@
 				"primary":{"file":"scenarios/HYDROGEN_EVOLUTION/primary/UPTAKE___HEAT_PUMP___NON_DOMESTIC___COUNT.csv","key":"Primary"}
 			}
 		},
-		"description":"<ul><li>Net zero compliant to 2050 target</li><li>Energy system adapted for hydrogen use</li><li>Hydrogen used in heating and industry</li></ul>",
+		"description":"<ul><li>Net Zero through electricity and hydrogen.</li><li>Hydrogen used in industry, HGVs and some heating.</li><li>Electrification remains the dominant pathway.</li></ul>",
 		"negativecolor":"#d7191c"
 	}
 }
