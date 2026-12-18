@@ -94,7 +94,7 @@ OI.ready(function(){
 				"popup": {
 					"text": function(attr){
 						var popup,title,dp,value;
-						popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';
+						/*popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';*/
 						title = (attr.properties[attr.name]||'?');
 						dp = (typeof attr.parameter.dp==="number" ? attr.parameter.dp : 2);
 						value = '<strong>%PARAMETER% '+this.options.key+':</strong> '+(typeof attr.value==="number" ? (dp==0 ? Math.round(attr.value) : attr.value.toFixed(dp)).toLocaleString()+''+(attr.parameter.units ? '&thinsp;'+attr.parameter.units : '') : '?');
@@ -114,7 +114,7 @@ OI.ready(function(){
 				"popup": {
 					"text": function(attr){
 						var popup,title,dp,value;
-						popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';
+						/*popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';*/
 						title = (attr.properties[attr.name]||'?');
 						dp = (typeof attr.parameter.dp==="number" ? attr.parameter.dp : 2);
 						value = '<strong>%PARAMETER% '+this.options.key+':</strong> '+(typeof attr.value==="number" ? (dp==0 ? Math.round(attr.value) : attr.value.toFixed(dp)).toLocaleString()+''+(attr.parameter.units ? '&thinsp;'+attr.parameter.units : '') : '?');
@@ -134,7 +134,7 @@ OI.ready(function(){
 				"popup": {
 					"text": function(attr){
 						var popup,title,dp,value;
-						popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';
+						/*popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';*/
 						title = (attr.properties[attr.name]||'?');
 						dp = (typeof attr.parameter.dp==="number" ? attr.parameter.dp : 2);
 						value = '<strong>%PARAMETER% '+this.options.key+':</strong> '+(typeof attr.value==="number" ? (dp==0 ? Math.round(attr.value) : attr.value.toFixed(dp)).toLocaleString()+''+(attr.parameter.units ? '&thinsp;'+attr.parameter.units : '') : '?');
@@ -154,7 +154,7 @@ OI.ready(function(){
 				"popup": {
 					"text": function(attr){
 						var popup,title,dp,value;
-						popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';
+						/*popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';*/
 						title = (attr.properties[attr.name]||'?');
 						dp = (typeof attr.parameter.dp==="number" ? attr.parameter.dp : 2);
 						value = '<strong>%PARAMETER% '+this.options.key+':</strong> '+(typeof attr.value==="number" ? (dp==0 ? Math.round(attr.value) : attr.value.toFixed(dp)).toLocaleString()+''+(attr.parameter.units ? '&thinsp;'+attr.parameter.units : '') : '?');
@@ -174,7 +174,7 @@ OI.ready(function(){
 				"popup": {
 					"text": function(attr){
 						var popup,title,dp,value;
-						popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';
+						/*popup = '<h3>%TITLE%</h3><p>%VALUE%</p><p class="warning padded">We could potentially include a graph here showing a line for %SCENARIO%+%PARAMETER%+%TITLE% over the entire time range.</p>';*/
 						title = (attr.properties[attr.name]||'?');
 						dp = (typeof attr.parameter.dp==="number" ? attr.parameter.dp : 2);
 						value = '<strong>%PARAMETER% '+this.options.key+':</strong> '+(typeof attr.value==="number" ? (dp==0 ? Math.round(attr.value) : attr.value.toFixed(dp)).toLocaleString()+''+(attr.parameter.units ? '&thinsp;'+attr.parameter.units : '') : '?');
